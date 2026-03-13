@@ -1,0 +1,298 @@
+export default function CoffeeShopWebsite() {
+  const menu = [
+    {
+      name: "Iced Spanish Latte",
+      price: "₱175",
+      desc: "Creamy, sweet, and smooth coffee served over ice.",
+      image:
+        "https://images.unsplash.com/photo-1517701550927-30cf4ba1f908?auto=format&fit=crop&w=900&q=80",
+    },
+    {
+      name: "Caramel Latte",
+      price: "₱165",
+      desc: "Rich espresso, steamed milk, and caramel flavor in every sip.",
+      image:
+        "https://images.unsplash.com/photo-1509042239860-f550ce710b93?auto=format&fit=crop&w=900&q=80",
+    },
+    {
+      name: "Mocha Frappe",
+      price: "₱190",
+      desc: "A cold blended chocolate coffee drink for a sweet café treat.",
+      image:
+        "https://images.unsplash.com/photo-1578314675249-a6910f80cc4e?auto=format&fit=crop&w=900&q=80",
+    },
+    {
+      name: "Snacks & Café Bites",
+      price: "₱99+",
+      desc: "Light snacks and sweet treats that pair perfectly with coffee.",
+      image:
+        "https://images.unsplash.com/photo-1555507036-ab794f4afe5a?auto=format&fit=crop&w=900&q=80",
+    },
+  ];
+
+  const features = [
+    "Coffee and café favorites",
+    "Cozy tambayan space",
+    "Study-friendly atmosphere",
+    "Snacks and sweet treats",
+  ];
+
+  const gallery = [
+    "https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&w=1200&q=80",
+    "https://images.unsplash.com/photo-1442512595331-e89e73853f31?auto=format&fit=crop&w=1200&q=80",
+    "https://images.unsplash.com/photo-1501339847302-ac426a4a7cbb?auto=format&fit=crop&w=1200&q=80",
+  ];
+
+  return (
+    <div className="min-h-screen bg-[#f8f4ee] text-[#2f2118]">
+      <header className="sticky top-0 z-30 border-b border-[#eadfce] bg-[#f8f4ee]/90 backdrop-blur">
+        <div className="mx-auto flex max-w-7xl items-center justify-between px-6 py-4">
+          <div>
+            <p className="text-xs font-semibold uppercase tracking-[0.25em] text-[#8b5e3c]">
+              Pasay Branch
+            </p>
+            <h1 className="text-2xl font-extrabold tracking-wide">
+              Black Tiger Cafe
+            </h1>
+          </div>
+
+          <nav className="hidden items-center gap-6 text-sm font-medium md:flex">
+            <a href="#home" className="transition hover:text-[#8b5e3c]">
+              Home
+            </a>
+            <a href="#menu" className="transition hover:text-[#8b5e3c]">
+              Menu
+            </a>
+            <a href="#about" className="transition hover:text-[#8b5e3c]">
+              About
+            </a>
+            <a href="#gallery" className="transition hover:text-[#8b5e3c]">
+              Gallery
+            </a>
+            <a href="#contact" className="transition hover:text-[#8b5e3c]">
+              Contact
+            </a>
+          </nav>
+
+          <a
+            href="#contact"
+            className="rounded-full bg-[#6f4e37] px-5 py-2 text-sm font-semibold text-white shadow hover:opacity-90"
+          >
+            Visit Now
+          </a>
+        </div>
+      </header>
+
+      <section
+        id="home"
+        className="mx-auto grid max-w-7xl items-center gap-12 px-6 py-16 md:grid-cols-2 md:py-24"
+      >
+        <div>
+          <p className="mb-4 inline-block rounded-full bg-[#efe2d3] px-4 py-1 text-sm font-semibold text-[#8b5e3c]">
+            Bold coffee, cozy tambayan
+          </p>
+          <h2 className="text-4xl font-extrabold leading-tight md:text-6xl">
+            Coffee, snacks, and study-friendly vibes.
+          </h2>
+          <p className="mt-6 max-w-xl text-base leading-7 text-[#5d4738] md:text-lg">
+            Welcome to Black Tiger Cafe - Pasay Branch, a warm and modern café-inspired website made
+            for coffee lovers, students, friends, and anyone looking for a relaxing hangout space.
+          </p>
+
+          <div className="mt-8 flex flex-wrap gap-4">
+            <a
+              href="#menu"
+              className="rounded-2xl bg-[#6f4e37] px-6 py-3 font-semibold text-white shadow-lg hover:opacity-90"
+            >
+              Explore Menu
+            </a>
+            <a
+              href="#contact"
+              className="rounded-2xl border border-[#6f4e37] px-6 py-3 font-semibold text-[#6f4e37] hover:bg-[#6f4e37] hover:text-white"
+            >
+              Find Location
+            </a>
+          </div>
+
+          <div className="mt-10 grid gap-4 sm:grid-cols-3">
+            <div className="rounded-3xl bg-white p-5 shadow-sm ring-1 ring-[#eee2d6]">
+              <p className="text-2xl font-extrabold">4.8★</p>
+              <p className="mt-1 text-sm text-[#5d4738]">Customer vibe</p>
+            </div>
+            <div className="rounded-3xl bg-white p-5 shadow-sm ring-1 ring-[#eee2d6]">
+              <p className="text-2xl font-extrabold">Cozy</p>
+              <p className="mt-1 text-sm text-[#5d4738]">Café atmosphere</p>
+            </div>
+            <div className="rounded-3xl bg-white p-5 shadow-sm ring-1 ring-[#eee2d6]">
+              <p className="text-2xl font-extrabold">Daily</p>
+              <p className="mt-1 text-sm text-[#5d4738]">Coffee cravings</p>
+            </div>
+          </div>
+        </div>
+
+        <div className="relative">
+          <div className="absolute -left-6 -top-6 h-36 w-36 rounded-full bg-[#ead7c2] blur-3xl" />
+          <div className="absolute -bottom-8 right-0 h-44 w-44 rounded-full bg-[#d9bea1] blur-3xl" />
+          <div className="relative overflow-hidden rounded-[2rem] bg-white p-4 shadow-2xl">
+            <img
+              src="https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&w=1400&q=80"
+              alt="Black Tiger Cafe style coffee shop"
+              className="h-[440px] w-full rounded-[1.5rem] object-cover"
+            />
+          </div>
+        </div>
+      </section>
+
+      <section className="mx-auto max-w-7xl px-6 py-6">
+        <div className="grid gap-4 md:grid-cols-4">
+          {features.map((item) => (
+            <div key={item} className="rounded-3xl bg-white p-5 shadow-sm ring-1 ring-[#eee2d6]">
+              <p className="text-sm font-semibold leading-6">{item}</p>
+            </div>
+          ))}
+        </div>
+      </section>
+
+      <section id="menu" className="mx-auto max-w-7xl px-6 py-20">
+        <div className="mb-12 text-center">
+          <p className="text-sm font-semibold uppercase tracking-[0.2em] text-[#8b5e3c]">
+            Featured Picks
+          </p>
+          <h3 className="mt-3 text-3xl font-bold md:text-4xl">Black Tiger Bestsellers</h3>
+          <p className="mt-3 text-[#5d4738]">
+            A sample café menu layout you can customize with your real drinks and prices.
+          </p>
+        </div>
+
+        <div className="grid gap-6 md:grid-cols-2 xl:grid-cols-4">
+          {menu.map((item) => (
+            <div
+              key={item.name}
+              className="overflow-hidden rounded-[2rem] bg-white shadow-md ring-1 ring-[#eee2d6]"
+            >
+              <img src={item.image} alt={item.name} className="h-52 w-full object-cover" />
+              <div className="p-6">
+                <div className="mb-4 flex items-center justify-between gap-3">
+                  <h4 className="text-xl font-bold leading-tight">{item.name}</h4>
+                  <span className="rounded-full bg-[#efe2d3] px-3 py-1 text-sm font-semibold text-[#8b5e3c]">
+                    {item.price}
+                  </span>
+                </div>
+                <p className="text-sm leading-6 text-[#5d4738]">{item.desc}</p>
+                <button className="mt-6 w-full rounded-2xl bg-[#3b2a22] px-4 py-3 font-medium text-white hover:opacity-90">
+                  Order This
+                </button>
+              </div>
+            </div>
+          ))}
+        </div>
+      </section>
+
+      <section id="about" className="bg-white py-20">
+        <div className="mx-auto grid max-w-7xl items-center gap-10 px-6 md:grid-cols-2">
+          <div>
+            <p className="text-sm font-semibold uppercase tracking-[0.2em] text-[#8b5e3c]">
+              About Us
+            </p>
+            <h3 className="mt-3 text-3xl font-bold md:text-4xl">
+              A cozy Pasay café for coffee lovers and barkada hangouts.
+            </h3>
+            <p className="mt-6 leading-7 text-[#5d4738]">
+              This sample website is styled for Black Tiger Cafe - Pasay Branch, giving you a polished
+              online presence with a hero section, menu showcase, gallery, and contact details.
+            </p>
+            <p className="mt-4 leading-7 text-[#5d4738]">
+              You can use this design for a real café homepage, then connect it to online ordering,
+              reservations, social media links, or a full admin dashboard later.
+            </p>
+          </div>
+
+          <div className="grid gap-5 sm:grid-cols-2">
+            <div className="rounded-[2rem] bg-[#f8f4ee] p-6 shadow-sm">
+              <h4 className="text-2xl font-bold">Pasay</h4>
+              <p className="mt-2 text-sm text-[#5d4738]">City-based coffee shop concept</p>
+            </div>
+            <div className="rounded-[2rem] bg-[#f8f4ee] p-6 shadow-sm">
+              <h4 className="text-2xl font-bold">Near</h4>
+              <p className="mt-2 text-sm text-[#5d4738]">Schools and busy neighborhoods</p>
+            </div>
+            <div className="rounded-[2rem] bg-[#f8f4ee] p-6 shadow-sm">
+              <h4 className="text-2xl font-bold">Cozy</h4>
+              <p className="mt-2 text-sm text-[#5d4738]">Perfect for study sessions</p>
+            </div>
+            <div className="rounded-[2rem] bg-[#f8f4ee] p-6 shadow-sm">
+              <h4 className="text-2xl font-bold">Coffee</h4>
+              <p className="mt-2 text-sm text-[#5d4738]">Drinks, snacks, and café ambiance</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="gallery" className="mx-auto max-w-7xl px-6 py-20">
+        <div className="mb-10 text-center">
+          <p className="text-sm font-semibold uppercase tracking-[0.2em] text-[#8b5e3c]">Gallery</p>
+          <h3 className="mt-3 text-3xl font-bold md:text-4xl">Inside the café mood</h3>
+        </div>
+
+        <div className="grid gap-6 md:grid-cols-3">
+          {gallery.map((image, index) => (
+            <div key={index} className="overflow-hidden rounded-[2rem] bg-white p-3 shadow-md">
+              <img
+                src={image}
+                alt={`Coffee shop gallery ${index + 1}`}
+                className="h-72 w-full rounded-[1.5rem] object-cover"
+              />
+            </div>
+          ))}
+        </div>
+      </section>
+
+      <section id="contact" className="mx-auto max-w-7xl px-6 py-20">
+        <div className="grid gap-8 rounded-[2rem] bg-[#6f4e37] p-8 text-white md:grid-cols-2 md:p-12">
+          <div>
+            <p className="text-sm font-semibold uppercase tracking-[0.2em] text-[#f1ddc8]">
+              Visit Us
+            </p>
+            <h3 className="mt-3 text-3xl font-bold">Visit Black Tiger Cafe in Pasay.</h3>
+            <p className="mt-4 max-w-md leading-7 text-[#f7eee6]">
+              2118 F. Fernando St., Pasay City, Metro Manila, Philippines
+              <br />
+              Open daily - customize this with your official store hours
+            </p>
+
+            <div className="mt-6 space-y-2 text-sm text-[#f7eee6]">
+              <p>Email: hello@blacktigercafe.com</p>
+              <p>Phone: +63 912 345 6789</p>
+              <p>Instagram: @blacktigercafe</p>
+            </div>
+          </div>
+
+          <form className="grid gap-4">
+            <input
+              type="text"
+              placeholder="Your name"
+              className="rounded-2xl border border-white/20 bg-white/10 px-4 py-3 placeholder:text-white/70 focus:outline-none"
+            />
+            <input
+              type="email"
+              placeholder="Your email"
+              className="rounded-2xl border border-white/20 bg-white/10 px-4 py-3 placeholder:text-white/70 focus:outline-none"
+            />
+            <textarea
+              placeholder="Your message"
+              rows="4"
+              className="rounded-2xl border border-white/20 bg-white/10 px-4 py-3 placeholder:text-white/70 focus:outline-none"
+            />
+            <button className="rounded-2xl bg-white px-6 py-3 font-semibold text-[#6f4e37] hover:opacity-90">
+              Send Message
+            </button>
+          </form>
+        </div>
+      </section>
+
+      <footer className="border-t border-[#e8ddd1] px-6 py-6 text-center text-sm text-[#6b5646]">
+        © 2026 Black Tiger Cafe - Pasay Branch. Sample website design.
+      </footer>
+    </div>
+  );
+}
